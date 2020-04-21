@@ -4,4 +4,4 @@
 * Whenever a user gives a review to a book a record is added to the combination of isbn and username.
 # HTML:
 * There will be a textbox for user to give a review about beneath which all reviews given by other users are shown with username followed by review in the form of lists.
-* After submitting a review the page refreshes to same page and new review is shown on top of reviews.
+* After submitting a review the page refreshes to the same page and new review is shown at end of all reviews.
